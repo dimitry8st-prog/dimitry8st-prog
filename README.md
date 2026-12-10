@@ -9,7 +9,7 @@
 
 ## 👋 About me
 
-I am **Dmitry Stepanov**, a **Prompt Engineer**.
+I am **Dmitry Stepanov**, an **AI Solutions Architect, Prompt Engineer and Python Developer**.
 
 I design structured prompts, test LLM behavior and create practical AI solutions for real tasks. I work with Telegram bots, AI assistants, prompt chains, context management and business-process automation.
 
