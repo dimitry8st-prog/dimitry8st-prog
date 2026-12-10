@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Dmitry Stepanov — Prompt Engineer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Dmitry Stepanov — AI Solutions Architect, Prompt Engineer and Python Developer" width="100%" />
 </p>
 
 <p align="center">
