@@ -11,14 +11,18 @@
 
 I am **Dmitry Stepanov**, an **AI Solutions Architect, Prompt Engineer and Python Developer**.
 
-I design structured prompts, test LLM behavior and create practical AI solutions for real tasks. I work with Telegram bots, AI assistants, prompt chains, context management and business-process automation.
+I design practical AI solutions for medicine and business, combining prompt engineering, Python development, system architecture and workflow automation. My approach emphasizes reliable sources, testing, documentation and human oversight.
 
-- 🧠 Designing and improving prompts for LLMs
-- 🧪 Testing responses, scenarios and prompt quality
-- 🤖 Creating AI assistants and Telegram bots
-- 🔗 Building LLM integrations and prompt chains
-- ⚙️ Automating routine tasks with AI
-- 📚 Developing reusable prompt templates and practical AI cases
+I am a practicing neurologist with 29 years of clinical experience and additional higher education in law and economics. I completed a Python development and automation internship at **AI Business Systems (Copenhagen, Denmark), October 9 – December 9, 2026**.
+
+- 🧠 AI agents, multi-agent workflows and LLM integrations
+- 📚 RAG systems, knowledge bases and context management
+- 🤖 Telegram bots, AI assistants and Python applications
+- ⚙️ Business-process automation and API integrations
+- 🧪 Prompt evaluation, automated testing and reliability
+- 🏗️ Solution architecture, technical documentation and deployment
+
+**[Personal website](https://st8dom.ru) · [Professional biography](https://st8dom.ru/about/)**
 
 ## 🛠 Tech stack
 
@@ -32,12 +36,17 @@ I design structured prompts, test LLM behavior and create practical AI solutions
   <img src="https://img.shields.io/badge/PostgreSQL-48657F?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Docker-4EA3FF?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-2457A6?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/RAG-2457A6?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI%20Agents-17324D?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
 </p>
 
 ## 🚀 What I do
 
 | Direction | What I do |
 |---|---|
+| **AI solution architecture** | Modular systems, agent orchestration, human oversight and integration design |
+| **RAG and knowledge bases** | Document retrieval, contextual answers and source-aware workflows |
 | **Prompt engineering** | Structured prompts, prompt chains, testing and reusable templates |
 | **LLM integrations** | Context handling, external tools and API-based AI workflows |
 | **AI assistants** | Telegram assistants, FAQ bots and task-oriented agents |
@@ -174,21 +183,24 @@ RAG assistant with FAISS vector search, document indexing, dialogue memory, sour
 
 ## 🎯 Current focus
 
-- Prompt engineering for real business tasks
-- Reliable prompt chains and context management
-- AI assistants and Telegram bots
-- Prompt testing and evaluation
-- Better project documentation and packaging
+- Applied AI architecture for medicine and business
+- AI agents, RAG and reliable LLM workflows
+- Python development and business-process automation
+- AI-assisted verification, testing and documentation
+- Research and development of practical AI products
 
 ## 📬 Contacts
 
+- Website: [st8dom.ru](https://st8dom.ru)
+- Professional biography: [About me](https://st8dom.ru/about/)
 - GitHub: [dimitry8st-prog](https://github.com/dimitry8st-prog)
 - Telegram: [@stepanovda_craft](https://t.me/stepanovda_craft)
-- Электронная почта: [dimitry8st@gmail.com](mailto:dimitry8st@gmail.com)
-- Электронная почта: [dimitry.analytix@gmail.com](mailto:dimitry.analytix@gmail.com)
+- Telegram channel: [@Dmitryprompt](https://t.me/Dmitryprompt)
+- Email: [dimitry8st@gmail.com](mailto:dimitry8st@gmail.com)
+- Email: [dimitry.analytix@gmail.com](mailto:dimitry.analytix@gmail.com)
 
 ---
 
 <p align="center">
-  <b>Turning clear ideas into reliable prompts and useful AI solutions.</b>
+  <b>From clear requirements to reliable AI solutions.</b>
 </p>
